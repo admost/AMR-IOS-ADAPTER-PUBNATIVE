@@ -31,13 +31,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AMRAdapterPubnativeLib",
-            url: "https://github.com/admost/AMR-IOS-ADAPTER-PUBNATIVE/releases/download/3.9.3/AMRAdapterPubnative.xcframework.zip",
-            checksum: "728d3d9ba154be5578f946c4a07000f13d3bb95d5e003fce5652e306fe966924"
+            url: "https://github.com/admost/AMR-IOS-ADAPTER-PUBNATIVE/releases/download/3.10.1/AMRAdapterPubnative.xcframework.zip",
+            checksum: "0cec9343d2b9262a70b3fac76d2d25ac762162bc315aecf13639165008406cd6"
         ),
         .binaryTarget(
             name: "HyBid",
-            url: "https://github.com/pubnative/pubnative-hybid-ios-sdk/releases/download/3.9.3/HyBid.xcframework.zip",
-            checksum: "8fd585aa45e9c1b9ff80d27f679a496d81a10652657558e4ae81a0548936b42d"
+            url: "https://github.com/pubnative/pubnative-hybid-ios-sdk/releases/download/3.10.1/HyBid.xcframework.zip",
+            checksum: "af1c4ca039f53067a02f10bf9e46e604ed6e1a37a1bb747d5e474c1587cf1efb"
         )
     ]
 )
